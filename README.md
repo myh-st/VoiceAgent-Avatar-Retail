@@ -859,6 +859,33 @@ The avatar implementation relies on the Azure Voice Live realtime session plus W
 
 This application supports both local development and production deployment to Azure Container Apps with zero workflow changes required.
 
+### Quick Deploy to Azure
+
+Deploy the complete infrastructure to Azure with one click:
+
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmyh-st%2FVoiceAgent-Avatar-Retail%2Fmain%2Finfra%2Fmain.bicep)
+
+This will deploy:
+- Azure Container Registry for storing the application image
+- Azure Container Apps Environment and Container App
+- Azure AI Search for knowledge base
+- Azure Cosmos DB for conversation analytics
+- Azure SQL Database for order tracking
+- Storage Account for logs
+- Log Analytics Workspace for monitoring
+
+**Prerequisites:**
+- Active Azure subscription
+- Azure OpenAI resource with GPT-4 Realtime model deployed
+- Azure Speech resource enabled for Voice Live API
+
+**After deployment:**
+1. Build and push the Docker image to the created Azure Container Registry
+2. Configure AI Search index with your knowledge base
+3. Update environment variables with Logic App URLs (if using)
+
+For detailed deployment instructions and manual deployment options, see the [Infrastructure README](./infra/README.md).
+
 ### Local Development (No Changes Required)
 
 The current local development workflow remains completely unchanged:
