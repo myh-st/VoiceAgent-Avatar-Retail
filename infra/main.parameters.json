@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "appName": {
+      "value": "voiceagent"
+    },
+    "location": {
+      "value": "eastus2"
+    },
+    "environment": {
+      "value": "dev"
+    },
+    "azureOpenAIEndpoint": {
+      "value": "https://YOUR-OPENAI-RESOURCE.openai.azure.com/"
+    },
+    "azureOpenAIDeploymentName": {
+      "value": "gpt-4o-realtime-preview"
+    },
+    "_comment_secrets": "WARNING: Never commit actual secrets to version control. Use empty strings or create a separate parameters file (e.g., main.parameters.local.json) for actual values and add it to .gitignore",
+    "azureOpenAIApiKey": {
+      "value": ""
+    },
+    "searchServiceSku": {
+      "value": "basic"
+    },
+    "avatarCharacter": {
+      "value": "lisa"
+    },
+    "avatarStyle": {
+      "value": "casual-sitting"
+    },
+    "containerImageTag": {
+      "value": "latest"
+    },
+    "ecomApiUrl": {
+      "value": ""
+    },
+    "logicAppUrlShipment": {
+      "value": ""
+    },
+    "logicAppUrlCallLog": {
+      "value": ""
+    },
+    "minReplicas": {
+      "value": 1
+    },
+    "maxReplicas": {
+      "value": 10
+    },
+    "sqlAdminUsername": {
+      "value": "sqladmin"
+    },
+    "sqlAdminPassword": {
+      "value": ""
+    }
+  }
+}
