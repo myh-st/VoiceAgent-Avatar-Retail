@@ -1,5 +1,4 @@
 # Bicep ignore file
 *.md
 *.sh
-*.json
 .git*
