@@ -35,7 +35,25 @@ Click the "Deploy to Azure" button in the main README.md file, which will:
 3. Allow you to customize parameters
 4. Deploy all resources with one click
 
-### Option 2: Azure CLI Deployment
+### Option 2: Automated Script Deployment (Recommended for CLI)
+
+Use the provided deployment script for a guided deployment experience:
+
+```bash
+cd infra
+
+# Update main.parameters.json with your values first
+# Then run:
+./deploy.sh
+```
+
+The script will:
+- Check Azure CLI installation and login status
+- Create resource group if it doesn't exist
+- Deploy the Bicep template with your parameters
+- Display deployment outputs and next steps
+
+### Option 3: Manual Azure CLI Deployment
 
 #### Prerequisites
 - [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli) installed
@@ -70,6 +88,7 @@ Click the "Deploy to Azure" button in the main README.md file, which will:
 
 5. **Deploy the template**
    ```bash
+   cd infra
    az deployment group create \
      --resource-group rg-voiceagent-dev \
      --template-file main.bicep \
@@ -84,7 +103,7 @@ Click the "Deploy to Azure" button in the main README.md file, which will:
      --query properties.outputs
    ```
 
-### Option 3: PowerShell Deployment
+### Option 4: PowerShell Deployment
 
 ```powershell
 # Login to Azure
