@@ -17,8 +17,9 @@
     "azureOpenAIDeploymentName": {
       "value": "gpt-4o-realtime-preview"
     },
+    "_comment_secrets": "WARNING: Never commit actual secrets to version control. Use empty strings or create a separate parameters file (e.g., main.parameters.local.json) for actual values and add it to .gitignore",
     "azureOpenAIApiKey": {
-      "value": "YOUR-OPENAI-API-KEY"
+      "value": ""
     },
     "searchServiceSku": {
       "value": "basic"
@@ -51,7 +52,7 @@
       "value": "sqladmin"
     },
     "sqlAdminPassword": {
-      "value": "YOUR-SQL-PASSWORD-HERE"
+      "value": ""
     }
   }
 }
